@@ -1,4 +1,4 @@
 ## De verschillende locaties
-* [Strandbar](/strandbar)
-* Zomerbar
-* Zomerlust
+## [Strandbar](/strandbar)
+## [Strandbar](/strandbar)
+## [Strandbar](/strandbar)
